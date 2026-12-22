@@ -1,0 +1,44 @@
+[
+    {
+        "employee_id": "101",
+        "name": "Arjun",
+        "salary": "60000",
+        "rejection_reason": "Duplicate employee ID"
+    },
+    {
+        "employee_id": "104",
+        "name": "",
+        "salary": "35000",
+        "rejection_reason": "Missing employee name"
+    },
+    {
+        "employee_id": "",
+        "name": "Priya",
+        "salary": "40000",
+        "rejection_reason": "Missing employee ID"
+    },
+    {
+        "employee_id": "105",
+        "name": "Rahul",
+        "salary": "abc",
+        "rejection_reason": "Invalid salary"
+    },
+    {
+        "employee_id": "106",
+        "name": "Anil",
+        "salary": "-500",
+        "rejection_reason": "Salary must be positive"
+    },
+    {
+        "employee_id": "102",
+        "name": "Vijay",
+        "salary": "48000",
+        "rejection_reason": "Duplicate employee ID"
+    },
+    {
+        "employee_id": "108",
+        "name": "Meena",
+        "salary": "0",
+        "rejection_reason": "Salary must be positive"
+    }
+]
